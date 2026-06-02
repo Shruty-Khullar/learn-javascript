@@ -52,7 +52,7 @@ console.log(arr7);
 
 //slice() is used to copy a part of an array. It does not change the original array. arr.slice(startIndex, endIndex) ->endIndex is excluded
 const arr8 = [1,2,3,4,5,"Shruty",true,9,0];
-const arr9 = arr1.slice(1,7);
+const arr9 = arr8.slice(1,7);
 console.log(arr9);
 //slice from 2 to end of array
 console.log(arr9.slice(2)); 

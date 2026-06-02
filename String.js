@@ -55,3 +55,10 @@ const text = 'a,b,c,d,e,f'
 console.log(text.split(','));
 const text2 = 'a-b-s-d-e-r-rf';
 console.log(text2.split('-').join('&'));
+
+let str100 = "Whats Up! My Name,  is Shruty";
+console.log(str100.split(' '));
+let str99 = [1,2,3,4,5,6];
+console.log(str99.join(''));
+
+
